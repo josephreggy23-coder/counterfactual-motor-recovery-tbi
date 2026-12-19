@@ -2,12 +2,6 @@
 <p align="center"><img src=".github/banner-figure.png" alt="Counterfactual Modeling of Motor Recovery After Traumatic Brain Injury" width="100%"></p>
 <!-- /umbrella-banner -->
 
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
 # CoRe-TBI
 
 **Counterfactual Recovery Modeling after Traumatic Brain Injury**
