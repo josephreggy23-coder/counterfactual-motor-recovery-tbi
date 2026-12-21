@@ -69,8 +69,8 @@ flowchart TD
 Requires Python 3.11 or newer.
 
 ```powershell
-git clone https://github.com/josephreggy23-coder/CoRe-TBI.git
-cd CoRe-TBI
+git clone https://github.com/josephreggy23-coder/counterfactual-motor-recovery-tbi.git
+cd counterfactual-motor-recovery-tbi
 python -m venv .venv
 .venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
 pip install -e ".[dev]"
