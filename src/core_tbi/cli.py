@@ -60,7 +60,7 @@ def datasets_download(dataset: str, file_id: int = typer.Option(..., help="File 
 
 @app.command("demo")
 def demo():
-    _, outputs = _paths(); outputs.mkdir(exist_ok=True)
+    _, outputs = _paths(); (outputs / "tables").mkdir(parents=True, exist_ok=True)
     frame = make_synthetic_longitudinal_tbi()
     model = RecoveryPlaneModel(FEATURES).fit(frame)
     scores = model.transform(frame)
