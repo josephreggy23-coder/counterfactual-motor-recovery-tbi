@@ -136,7 +136,7 @@ tests/                   CPU-level regression tests
 5. Evaluate across TBI, stroke, and pharmacological slowing without collapsing their biological labels.
 6. Add the prospective repetitive-mild-TBI rat metadata and synchronized LFP interface.
 
-See [docs/scientific_rationale.md](docs/scientific_rationale.md), [docs/compensation_definition.md](docs/compensation_definition.md), and [docs/validation_plan.md](docs/validation_plan.md) for the intended scientific interpretation.
+See [docs/scientific_rationale.md](docs/scientific_rationale.md), [docs/compensation_definition.md](docs/compensation_definition.md), and [docs/validation_plan.md](docs/validation_plan.md) for the intended scientific interpretation. Field definitions and data sources are in [docs/data_dictionary.md](docs/data_dictionary.md) and [docs/dataset_catalog.md](docs/dataset_catalog.md).
 
 ## Contributing and citation
 
