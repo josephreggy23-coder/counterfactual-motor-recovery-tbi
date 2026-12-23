@@ -10,3 +10,5 @@ With Python 3.11 or newer, install the development extras and run the tests from
 pip install -e ".[dev]"
 pytest
 ```
+
+The development extras include pre-commit. Run `pre-commit install` once to apply the Ruff lint and format hooks on each commit.
