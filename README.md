@@ -95,7 +95,7 @@ core-tbi datasets download alma --file-id <FILE_ID>
 core-tbi prepare --dataset alma
 core-tbi qc --input outputs/tables/synthetic_recovery_scores.csv
 core-tbi train-feature --input data/processed/features.csv
-core-tbi report --animal TBI_01
+core-tbi report TBI_01
 core-tbi demo
 ```
 
