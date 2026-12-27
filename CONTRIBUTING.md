@@ -11,4 +11,6 @@ pip install -e ".[dev]"
 pytest
 ```
 
+Where `make` is available, `make test` runs the test suite and `make demo` runs the synthetic demonstration.
+
 The development extras include pre-commit. Run `pre-commit install` once to apply the Ruff lint and format hooks on each commit.
