@@ -5,6 +5,8 @@ from pydantic import BaseModel, Field
 
 
 class RecoveryState(StrEnum):
+    """Recovery interpretation; COMPENSATION is an operational proxy, not a proven mechanism."""
+
     RESTITUTION = "restitution"
     COMPENSATION = "compensation"
     PERSISTENT_DYSFUNCTION = "persistent_dysfunction"
@@ -12,6 +14,8 @@ class RecoveryState(StrEnum):
 
 
 class PoseObservation(BaseModel):
+    """One body part in one frame of a long-format pose table."""
+
     dataset_id: str
     animal_id: str
     session_id: str
