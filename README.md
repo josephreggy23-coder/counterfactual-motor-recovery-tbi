@@ -99,6 +99,8 @@ core-tbi report TBI_01
 core-tbi demo
 ```
 
+Without `--input`, `core-tbi qc` reads the synthetic scores written by `core-tbi demo`, so run the demo first or pass your own table. The summary goes to `outputs/tables/qc_summary.csv` unless `--output` is given.
+
 `train-feature` requires a feature table containing stable `animal_id`, `timepoint`, and `condition` values. It refuses to run when those requirements are not met.
 
 ## Reproducibility and scientific safeguards
