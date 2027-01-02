@@ -60,6 +60,7 @@ def datasets_download(dataset: str, file_id: int = typer.Option(..., help="File 
 
 @app.command("demo")
 def demo():
+    """Run the synthetic demonstration and write its tables, figure, and reports."""
     _, outputs = _paths(); (outputs / "tables").mkdir(parents=True, exist_ok=True)
     frame = make_synthetic_longitudinal_tbi()
     model = RecoveryPlaneModel(FEATURES).fit(frame)
@@ -81,11 +82,13 @@ def demo():
 
 @app.command("report")
 def report(animal: str, input: Path = typer.Option(Path("outputs/tables/synthetic_recovery_scores.csv"))):
+    """Write an HTML report for one animal from a recovery-score table."""
     _, outputs = _paths(); typer.echo(animal_report(pd.read_csv(input), animal, outputs / "reports" / f"{animal}.html"))
 
 
 @app.command("prepare")
 def prepare(dataset: str = typer.Option(...)):
+    """Inventory a downloaded dataset and extract its source tables (ALMA only for now)."""
     data, outputs = _paths()
     if dataset == "alma":
         files = list((data / "raw" / "alma").glob("*.xlsx"))
@@ -105,6 +108,7 @@ def prepare(dataset: str = typer.Option(...)):
 
 @app.command("evaluate")
 def evaluate(group_by: str = "animal_id"):
+    """Print the grouped-evaluation policy; no metrics are computed."""
     typer.echo(f"Evaluation requires saved model predictions. Grouping is fixed at {group_by}; frame- or stride-random splits are forbidden.")
 
 
